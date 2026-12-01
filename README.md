@@ -1,5 +1,7 @@
 # Quant Research Lab
 
+> **New:** THEMIS, the verifiable backtesting engine behind the PLUTOS research bot, now lives in its own repository: [verifiable-backtesting-themis](https://github.com/Weini247/verifiable-backtesting-themis). This repository remains the archive of Release 2.1.
+
 **Evidence before advantage.** Release 2.1 presents a measured FX development comparison, its limitations and a bounded public reproduction path.
 
 [Research website](index.html) · [FX development study](fx-development.html) · [Research note](research/fx-development/CASE_STUDY.md) · [Reproduction](research/fx-development/README.md) · [Data rights](docs/DATA_LICENSING.md)
